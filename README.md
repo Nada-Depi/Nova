@@ -1,6 +1,9 @@
 <img width="1672" height="941" alt="NOVA Skincare Collection Showcase" src="https://github.com/user-attachments/assets/5a503789-b650-4ce1-90fc-e335ae12be17" />
 
-                                              ##  Simple Self-Care. Everyday Confidence.
+<div align="center">
+  <h3><strong>Simple Self-Care. Everyday Confidence.</strong></h3>
+  <p><em>Not more products. The right products.</em></p>
+</div>
                                               
 ## NOVA ✨
 
