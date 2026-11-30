@@ -308,7 +308,7 @@ NOVA is a modern, friendly, trustworthy, and practical personal care brand.
 | **Pinterest** | Visual Discovery & Traffic | Aesthetic product shots, self-care moodboards, ingredient infographics, routine ideas, and website traffic pins. |
 | **LinkedIn** | Professional Brand Awareness | Brand vision, company milestones, product launches, quality/innovation highlights, culture, and partnership opportunities. |
 
-## 📝 Content Strategy
+## 📝 Content Strategy & Direction
 
 **Core Approach:** Visual content + educational guidance + real product experiences + community engagement.
 
@@ -325,3 +325,120 @@ NOVA is a modern, friendly, trustworthy, and practical personal care brand.
 ### Content Formats
 Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-form Videos, and Pinterest Pins.
 
+### Content Direction
+- **Visual Direction:** Minimalist & clean design, natural lighting with soft shadows, neutral color palette, real product photography, simple typography, and a consistent visual identity.
+- **Tone of Voice:** Friendly, simple, clear, trustworthy, and practical—with zero exaggeration.
+
+### Content Ideas
+- 5-minute morning and evening routines
+- *"Where do I start?"* guide for beginners
+- Common routine mistakes and quick fixes
+- How to choose the right product for your needs
+- Simple men's grooming essentials
+- Customer Q&As and FAQs
+- Product comparisons and ingredient explainers
+- Practical bundles for everyday essentials
+
+## 📅 Content Plan: Visual & Written
+
+### Visual Plan
+
+| Pillar | Visual Idea |
+| :--- | :--- |
+| **Product Photography** | Product on a cream background, soft light, flat lay, and texture close-ups |
+| **Unboxing** | Opening the box, packaging close-ups, and first touch |
+| **Reviews & Experiences** | One-week trial, texture shots, and real customers |
+| **Educational** | 3-step routines, comparisons, and ingredient infographics |
+| **Lifestyle & Engagement** | Morning and evening routines, polls, and calm moments |
+
+> **Fixed Rule:** Use consistent templates for Carousels and Stories to maintain a unified visual identity.
+
+### Written Plan
+- **Language:** Simple Egyptian Arabic with personal care terms in English.
+- **Caption Structure:** Hook → Value → CTA.
+
+## 🗓️ Content Calendar
+
+### Monthly Themes
+
+| Month | Theme | Stage | Focus |
+| :--- | :--- | :--- | :--- |
+| **1** | Meet NOVA | Awareness | Introducing the brand and the *Simple Self-Care* idea, showcasing products, and unboxings |
+| **2** | Start Simple | Consideration | Simple routines, explaining usage and ingredients, and educational carousels |
+| **3** | Real Experiences | Trust & Conversion | First reviews, Q&As, product comparisons, and introducing bundles |
+| **4** | Routine for Everyone | Engagement | Men's grooming, family-friendly care content, polls, and audience interaction |
+| **5** | Value & Bundles | Conversion & Retention | Value bundles, customer follow-ups, and user-generated content (UGC) |
+| **6** | Our Community | Advocacy | Customer stories, a reviews campaign, and a summary of results & next steps |
+
+### Weekly Template
+
+| Day | Instagram | TikTok | Facebook | YouTube / LinkedIn / Pinterest / WhatsApp |
+| :--- | :--- | :--- | :--- | :--- |
+| **Saturday** | Static Post (Product Photography) + Stories Poll | – | Product / Bundle Post | Pinterest Pins |
+| **Sunday** | Educational Carousel | Tips & Tricks | – | WhatsApp Status |
+| **Monday** | Reel (Unboxing or Review) | Unboxing Video | Short Video | LinkedIn Post |
+| **Tuesday** | Stories (Q&A / Polls) | – | Customer Experience Post | Pinterest Pins, WhatsApp Status |
+| **Wednesday** | Reel (Routine / Product Usage) | Product Review | Interactive Post (Question) | YouTube Short |
+| **Thursday** | Lifestyle Post + Stories | Brand-Aligned Trend Video | General Post | LinkedIn Post, WhatsApp Status |
+| **Friday** | Light Stories & Reposting UGC | – | – | YouTube: Long-Form Video + Short |
+
+## 🗺️ Road Map
+
+| Phase | Timing | Focus | Milestones |
+| :--- | :--- | :--- | :--- |
+| **Phase 0: Pre-Launch** | Before launch | Readiness | Website fixed, manufacturer quotes, product proof, survey, accounts ready, and a 4-week content bank |
+| **Phase 1: Launch** | Month 1 | Awareness | Brand announcement, product introduction, WhatsApp Catalog, and first orders |
+| **Phase 2: Growth** | Months 2–3 | Education & Trust | Consistent educational content, influencers, paid ads, and first reviews. **Goal:** 20,000 reach & 3% engagement |
+| **Phase 3: Consolidation** | Months 4–6 | Conversion & Retention | Bundles, men's grooming, and follow-ups. **Goal:** 1,000 followers, 175 customers, 30 reviews, 200 orders, 90,000 EGP revenue & 15% repeat rate |
+| **Phase 4: Review & Next** | After Month 6 | Learn & Scale | Review KPIs, refine products, evaluate expansion, and deliver monthly competitor reports |
+
+## 🚀 Implementation (Action Plan)
+
+| Workstream | Key Tasks | Timeline |
+| :--- | :--- | :--- |
+| **Brand & Website** | Fix website links, optimize product pages, and publish clear shipping & exchange policies | Pre-launch |
+| **Product & Operations** | Secure manufacturer quotes, verify quality, finalize packaging, and manage stock | Pre-launch, then ongoing |
+| **Research** | Run audience survey, track competitors, and monitor social listening | Pre-launch, then monthly |
+| **Content Production** | Create product photos, Canva templates, videos, and captions | Weekly |
+| **Social Media Management** | Publish according to the weekly template and reply to comments | Daily |
+| **Paid Ads & Influencers** | Select creators, run small ad tests, measure performance, and optimize | From Month 1 |
+| **Customer Service** | Manage WhatsApp Business inquiries, post-purchase follow-ups, and review requests | From first order |
+| **Analytics & Reporting** | Track KPIs in Google Sheets, conduct weekly reviews, and share monthly reports | Weekly & monthly |
+
+## 💰 Budget
+
+> **Budget Check:** All figures and percentages are accurate. Total 6-month revenue reaches **90,000 EGP** across **200 orders** (at a **450 EGP** average order value), with a **50% contribution margin (45,000 EGP)** and **100% allocation** across operating costs, marketing, and a **13,500 EGP** buffer.
+
+### Revenue Plan (First 6 Months)
+
+| Month | Orders | Revenue (EGP) | Contribution 50% (EGP) |
+| :--- | :---: | :---: | :---: |
+| **1** | 10 | 4,500 | 2,250 |
+| **2** | 20 | 9,000 | 4,500 |
+| **3** | 30 | 13,500 | 6,750 |
+| **4** | 40 | 18,000 | 9,000 |
+| **5** | 45 | 20,250 | 10,125 |
+| **6** | 55 | 24,750 | 12,375 |
+| **Total** | **200** | **90,000** | **45,000** |
+
+### Budget Allocation
+
+| Item | Share | EGP |
+| :--- | :---: | :---: |
+| **Direct Product Cost** | 50% | 45,000 |
+| **Marketing** | 20% | 18,000 |
+| **Shipping & Packaging** | 10% | 9,000 |
+| **Admin & Setup** | 5% | 4,500 |
+| **Buffer** | 15% | 13,500 |
+| **Total** | **100%** | **90,000** |
+
+### Marketing Budget (18,000 EGP)
+- **Paid Ads (45%):** 8,100 EGP
+- **Content Production (25%):** 4,500 EGP
+- **Influencers & Samples (20%):** 3,600 EGP
+- **Tools & Other (10%):** 1,800 EGP
+
+### Unit Economics
+- **Contribution per Order:** $450 \times 50\% = 225\text{ EGP}$
+- **Target CAC:** $18,000 \div 175\text{ customers} \approx 103\text{ EGP}$ ($102.86\text{ EGP}$)
+- **Payback & Growth:** A new customer covers acquisition cost on the first order, and net profit scales with repeat purchases.
