@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="NOVA Skincare Collection Showcase" src="https://github.com/user-attachments/assets/5a503789-b650-4ce1-90fc-e335ae12be17" />
+
 ## NOVA
 
 A new personal care brand in Egypt: skincare, haircare and body care.
