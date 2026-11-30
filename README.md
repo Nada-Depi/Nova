@@ -100,7 +100,7 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 
 - **Vision:** To be a trusted personal care brand in Egypt, helping people choose the right products for them and making daily care simpler and easier to sustain.
 - **Mission:** To offer essential products for skin, hair, and body with suitable quality and mid-range prices, paired with clear information that helps customers build a practical routine suited to their lives.
-```[cite: 10, 15]
+[cite: 10, 15]
 
 
 ## Brand Values
