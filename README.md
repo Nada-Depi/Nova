@@ -1,6 +1,8 @@
-NOVA
+##NOVA
 
-Personal Care & Skincare for Everyday Self-Care
+A new personal care brand in Egypt: skincare, haircare and body care.
+Built on one idea: Simple Self-Care.
+Essential products, practical routines and clear guidance at accessible mid-range prices.
 
 ---
 
@@ -19,22 +21,19 @@ Instructor
 
 ---
 
-Project Overview
+##Project Overview
 
-NOVA is a personal care and skincare brand offering simple and effective products designed to support everyday self-care for both men and women.
+ A new personal care brand in Egypt
+Essential products for everyday needs
+Simple self-care, not complicated or time-consuming
+Current stage: build awareness and trust
+Private Label, sold on the website and social media
+Price range: Accessible Mid-Range NOVA is a personal care and skincare brand offering simple and effective products designed to support everyday self-care for both men and women.
 
-This project focuses on developing a digital marketing strategy for NOVA by understanding its target audience, analyzing competitors, creating relevant content, and building a strong digital presence. The project will demonstrate how effective content and digital marketing techniques can help NOVA connect with its audience, increase brand awareness, and build long-term customer engagement.
 
 ---
 
-Project Objectives
 
-- Build and strengthen NOVA's brand awareness across digital platforms.
-- Identify and understand the brand's target audience and customer needs.
-- Develop a clear and effective digital marketing strategy for the brand.
-- Create engaging and relevant social media content that reflects NOVA's identity.
-- Increase audience engagement and build trust and brand connection.
-- Define suitable KPIs to measure the performance of the digital marketing strategy.
 
 ---
 
