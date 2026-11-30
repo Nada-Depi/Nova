@@ -30,47 +30,15 @@ The project will cover:
 
 «Final Deliverable: A complete digital marketing strategy for NOVA, including brand and audience analysis, competitor analysis, content strategy, social media plan, sample content, KPIs, and final recommendations.»
 
-## Project Plan (5 Weeks)
+## 📅 Project Work Plan (5 Weeks)
 
-Week 1 — Research & Brand Analysis
-
-- Analyze NOVA's brand identity, products, and current positioning.
-- Research the personal care and skincare market.
-- Identify the target audience.
-- Create buyer personas.
-- Conduct competitor analysis.
-
-Week 2 — Digital Marketing Strategy
-
-- Define NOVA's digital marketing objectives.
-- Develop the brand's positioning and key messaging.
-- Select the most relevant digital platforms.
-- Define the communication tone and style.
-- Establish the main KPIs.
-
-Week 3 — Content Strategy
-
-- Define NOVA's content pillars.
-- Develop content ideas suitable for the target audience.
-- Create a social media content plan.
-- Develop sample posts and creative concepts.
-- Explore the use of AI tools in content creation and development.
-
-Week 4 — Content Creation & Optimization
-
-- Create and refine selected content samples.
-- Review content consistency with NOVA's brand identity.
-- Develop engagement-focused content ideas.
-- Analyze the expected performance of the proposed content.
-- Optimize the strategy based on findings.
-
-Week 5 — Finalization & Presentation
-
-- Review and finalize all project components.
-- Complete the final digital marketing strategy.
-- Organize project files and documentation.
-- Prepare the final presentation.
-- Present the final strategy, results, and recommendations.
+| Week | Phase | Key Tasks & Deliverables |
+| :--- | :--- | :--- |
+| **Week 1** | **Research & Brand Analysis** | • Analyze NOVA's brand identity, products, and current positioning.<br>• Research the personal care and skincare market.<br>• Identify target audience, create buyer personas, and conduct competitor analysis. |
+| **Week 2** | **Digital Marketing Strategy** | • Define digital marketing objectives and establish main KPIs.<br>• Develop brand positioning, key messaging, and communication tone.<br>• Select the most relevant digital platforms. |
+| **Week 3** | **Content Strategy** | • Define content pillars and develop audience-tailored content ideas.<br>• Create a social media content plan and sample creative concepts.<br>• Explore AI tools for content creation and development. |
+| **Week 4** | **Content Creation & Optimization** | • Create, refine, and review content samples for brand consistency.<br>• Develop engagement-focused content ideas.<br>• Analyze expected performance and optimize the strategy. |
+| **Week 5** | **Finalization & Presentation** | • Review, finalize, and document all project components.<br>• Complete the final digital marketing strategy.<br>• Prepare and deliver the final presentation and recommendations. |
 
 ## Project Overview
 
