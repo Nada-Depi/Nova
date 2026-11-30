@@ -21,16 +21,6 @@ Essential products, practical routines and clear guidance at accessible mid-rang
 
 ---
 
-## Project Overview
-
- A new personal care brand in Egypt
-Essential products for everyday needs
-Simple self-care, not complicated or time-consuming
-Current stage: build awareness and trust
-Private Label, sold on the website and social media
-Price range: Accessible Mid-Range NOVA is a personal care and skincare brand offering simple and effective products designed to support everyday self-care for both men and women.
-
-
 
 
 ## Project Scope
@@ -92,5 +82,15 @@ Week 5 — Finalization & Presentation
 - Present the final strategy, results, and recommendations.
 
 ---
+
+## Project Overview
+
+ A new personal care brand in Egypt
+Essential products for everyday needs
+Simple self-care, not complicated or time-consuming
+Current stage: build awareness and trust
+Private Label, sold on the website and social media
+Price range: Accessible Mid-Range NOVA is a personal care and skincare brand offering simple and effective products designed to support everyday self-care for both men and women.
+
 
 
