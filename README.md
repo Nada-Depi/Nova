@@ -122,3 +122,206 @@ On personal care shelves today, there are too many products, too many steps, and
 NOVA brings self-care back to its origin—simple, practical, and within everyone's reach. We focus on the **essentials** people truly need for skin, hair, and body, explain every product clearly, and help customers build a **routine** they can actually stick to at a fair price.
 
 > **Not more products. The right products.** — We don't tell you to buy more; we tell you to buy right.
+
+## Market Research
+
+NOVA operates in Egypt's personal care market across **Skincare**, **Haircare**, and **Body Care** for women and men, backed by an **18% retail value growth** in Egypt's beauty and personal care market in 2025 (per Euromonitor).
+
+### Key Characteristics & Trends
+- **Growing Demand & Local Competition:** Rising daily grooming habits alongside growing local Egyptian brands.
+- **Price & Value Sensitivity:** Shoppers seek affordable quality, clear value for money, and honest reviews/social proof.
+- **Digital Discovery:** Instagram and TikTok strongly drive product discovery and buying choices.
+- **Core Trends:** Simple routines, affordable self-care, ingredient awareness, social commerce, multifunctional products, and men's grooming.
+
+### Core Customer Needs
+- Clear product guidance and usage instructions to avoid confusion.
+- Simple routines and everyday essentials instead of product overload.
+- Fair pricing and reliable quality before purchase.
+
+> *Note: Initial strategic assumptions to be validated through competitor research, customer surveys, and social listening.*
+[cite: 18]
+
+## Competitor Analysis
+
+### Competitor Types
+- **Direct Competitors:** Brands offering products similar to NOVA's core categories.
+- **Indirect Competitors:** Alternative brands or solutions addressing the same customer personal care needs.
+
+### Main Competitors
+
+| Competitor | Focus | Strengths | Gap |
+| :--- | :--- | :--- | :--- |
+| **Essentials** | Beauty, skincare, haircare, body | Egyptian brand since 2018, wide range, mall branches, bundles & offers, strong quality focus | Wide range makes choosing harder; lacks clear customer guidance |
+| **Bubblzz** | Bath, body, haircare, fragrances | Playful identity, sensory experience, vegan & cruelty-free values, gift sets | More lifestyle-focused than routine-focused; customers still need simple recommendations |
+| **Rhea Beauty** | Skincare, body, hair, makeup | High variety, bundles, strong focus on scents & experience, website reviews | Large range confuses shoppers who do not know their exact needs |
+| **Soul & More** | Skincare & body care | Egyptian brand since 2017, 90+ SKUs, affordable quality, strong retail presence | Heavy focus on scents and body; room for clearer education and simpler routines |
+| **NOVA** | Everyday personal care | Simplicity, essential products, and clear routine guidance | — |
+
+### Monitoring List & Benchmarking Criteria
+- **Brands to Follow:** Eva Cosmetics *(broad category reach)*, Starville *(skincare)*, Vacation by Majestic *(active ingredients & specialized care)*, and Raw African *(natural skin, hair, and body care)*.
+- **Benchmarking Criteria:** Product Range, Pricing, Content Strategy, Social Engagement, Customer Reviews, Brand Positioning, and Social Media Presence.
+
+> **Competitive Gap:** Most competitors compete on variety, scents, trends, or lifestyle. NOVA owns the white space by delivering a simple, guided personal care experience that answers: *Where do I start? What are the essentials? How do I use them? And how do I build a routine that fits my needs and budget?*
+
+
+## 📈 Market Opportunities
+
+- **Own the Simple Self-Care Concept:** Position NOVA as the go-to choice for straightforward, clutter-free daily routines.
+- **Educate Instead of Only Selling:** Build authority and loyalty through clear, practical guidance before pushing sales.
+- **Affordable Everyday Essentials:** Deliver accessible quality suited to regular repurchase cycles.
+- **5-Minute Routines for Busy Consumers:** Design fast, easy-to-follow steps that fit demanding schedules.
+- **Grow Men's Grooming:** Tap into rising male interest in simple, no-fuss daily skin, hair, and body care.
+- **Trust Through Real Experiences & Reviews:** Turn genuine user feedback and everyday results into strong social proof.
+- **Digital-First Growth:** Scale discovery and conversion using Reels, TikTok, carousels, creator collaborations, and targeted ads.
+
+  ## 🎯 SWOT Analysis
+
+| Strengths | Weaknesses |
+| :--- | :--- |
+| - Clear identity helping customers choose right (*Simple Self-Care*)<br>- Essential products at mid-range prices for a broad audience<br>- Coverage across Skincare, Haircare, and Body Care<br>- Simple, practical routines that simplify daily care<br>- Flexible private label model without factory overhead<br>- Direct digital sales and customer communication channels | - New brand with no prior awareness or customer base<br>- Limited marketing budget compared to established rivals<br>- No initial customer reviews or social proof<br>- Reliance on third-party factories (less control over some production stages)<br>- Limited SKU count at initial launch<br>- Requires time to build brand equity and consistent educational content |
+
+| Opportunities | Threats |
+| :--- | :--- |
+| - Growing consumer interest in personal care<br>- High demand for good-quality, fairly priced products<br>- Expansion of e-commerce and online shopping in Egypt<br>- Direct customer reach via social media<br>- Educational content marketing and authentic UGC<br>- Collaborations with content creators and influencers<br>- Growing men's grooming segment<br>- Product line expansion guided by sales data and feedback | - Fierce competition from local and global brands<br>- Inflation and declining consumer purchasing power<br>- Fluctuations in raw material and packaging costs<br>- Difficulty winning trust away from established brands<br>- Rapidly shifting consumer trends<br>- Risk of negative reviews from quality or usage issues<br>- Rising digital ad costs and crowded social feeds<br>- Challenges maintaining long-term customer retention |
+
+## 🌐 PEST Analysis
+
+| Factor | Key Drivers & Impact |
+| :--- | :--- |
+| **Political & Legal** | Cosmetics regulations, consumer protection laws, and strict compliance with honest marketing claims. |
+| **Economic** | Inflation, currency fluctuations, rising production costs, and increasingly value-seeking customers. |
+| **Social** | Growing self-care awareness, with customer reviews and content creators heavily influencing purchasing decisions. |
+| **Technological** | Expansion of e-commerce, targeted digital ads, data analytics, online payments, and AI-powered tools. |
+
+## 👥 Target Audience
+
+| Segment | Age Range |
+| :--- | :--- |
+| **Young Women** | 18–25 |
+| **Working Women** | 26–35 |
+| **Adult Women** | 36–50 |
+| **Men (Secondary)** | 25–50 |
+
+## 👤 Buyer Personas
+
+| Persona | Profile | Goals | Pain Points | Buying Motivation | Channels |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Mariam**<br>*22, Student, Cairo (Primary)* | Young Skincare Beginner | Start caring for her skin, understand which products suit her, and buy at suitable prices | Doesn't know where to start, gets confused by the number of products, and is easily influenced by social media trends | Suitable price, ratings, and educational content | Instagram, TikTok |
+| **Salma**<br>*30, Working Woman, Giza (Primary)* | Busy Everyday Care User | Build a simple daily routine with practical products that save time and effort | Limited time, dislikes long routines, and wants products worth their price | Ease of use, quality, and value for money | Facebook, Instagram |
+| **Hala**<br>*40, Working Mother, Giza (Primary)* | Family & Everyday Care Buyer | Cover daily care needs for herself and her family with reliable products balancing quality and budget | Diverse family needs, avoids unguaranteed products, and looks for real value | Trust, ratings, suitable price, and product variety | Facebook, WhatsApp |
+| **Omar**<br>*29, Employee, Cairo (Secondary)* | Practical Personal Care User | Maintain cleanliness and appearance with easy-to-use products bought from one place | Uninterested in complicated routines, unsure how to choose, and dislikes wasting time comparing | Practicality, ease of choice, and fair price | Facebook, Instagram |
+
+## 🧩 Customer Pain Points
+
+- **Time Constraints:** Not enough time for daily self-care.
+- **Routine Complexity:** Complicated routines with too many products and steps.
+- **Selection Confusion:** Not knowing which products suit their actual needs.
+- **Unplanned Purchases:** Buying multiple products without a clear plan.
+- **Low Consistency:** Difficulty sticking to long, demanding routines.
+- **Value Hesitation:** Comparing price and quality closely before buying.
+- **Usage Uncertainty:** Unclear instructions on how to use products properly.
+- **New-Brand Skepticism:** Low initial trust in an unfamiliar brand.
+
+## 🎯 USP & Positioning
+
+> **NOVA makes everyday self-care simpler by focusing on essential products, practical routines, and clear guidance at accessible mid-range prices.**
+
+## 🌿 Brand Personality & Tone of Voice
+
+NOVA is a modern, friendly, trustworthy, and practical personal care brand.
+
+| Element | Details |
+| :--- | :--- |
+| **Core Traits** | Friendly, Trustworthy, Modern, Practical, Knowledgeable, Inclusive |
+| **Brand Archetype** | **The Caregiver** & **The Everyman** |
+
+### Tone of Voice
+- **Simple & Friendly:** Approachable, everyday language that feels human and welcoming.
+- **Clear & Professional:** Straightforward guidance without unnecessary jargon or complexity.
+- **Benefit & Usage Focused:** Explains what the product does and how to use it clearly.
+- **Honest & Grounded:** Realistic expectations with zero exaggeration or overpromising.
+
+## 🎨 Brand Identity: Colors & Color Theory
+
+| Color | Used On | Meaning |
+| :--- | :--- | :--- |
+| **Muted Olive Green** | Skincare | Nature, freshness, renewal |
+| **Dusty Mauve** | Haircare | Calm, self-care, simple elegance |
+| **Cream / Soft Beige** | Body Care, backgrounds | Purity, softness, neutral base |
+| **Clay / Terracotta** | Some Body Care packs | Warmth, energy, grounding |
+| **Charcoal** | Men's and sport products | Practical, strong, clear |
+
+## 🧩 Color Theory & Brand Alignment
+
+1. **Supporting Simplicity & a Practical Routine:** All shades are low-saturation (muted), easy on the eye, and non-distracting—reinforcing that self-care is a calm, simple routine rather than a complicated one.
+2. **Clear Guidance:** Color coding (**green** = skin & face, **mauve** = hair, **beige / terracotta** = body) directly fulfills NOVA's promise of helping customers build a routine without confusion.
+3. **Inclusivity & Accessible Mid-Range:** Warm, earthy tones create an approachable, welcoming feel, while clean packaging and modern hues preserve a refined, elevated look that fits the mid-range tier.
+
+
+## 🎯 Marketing Objectives
+
+| Objective | Description | KPIs |
+| :--- | :--- | :--- |
+| **1. Brand Awareness** | Increase audience awareness of the brand and its products, and clarify that care doesn't need many products, but suitable choices | Reach, Impressions, Profile Visits, Brand Searches |
+| **2. Engagement & Trust** | Build a relationship with educational content, tips, and answers to common questions | Saves, Shares, Comments, Engagement Rate, Messages |
+| **3. Conversion** | Turn interest into store visits and real orders by showing products clearly and making choosing and buying easy | Product Page Visits, Add-to-Cart Rate, Conversion Rate, Orders |
+
+## 🧭 Customer Journey
+
+| Stage | Customer Thinks | NOVA's Role | KPIs |
+| :--- | :--- | :--- | :--- |
+| **Awareness** | Where do I start? | Short educational content | Reach, Video Views, Profile Visits |
+| **Consideration** | Is this right for me? Is it worth the price? | Explain usage, ingredients, and prices | Saves, Shares, Product Page Visits |
+| **Conversion** | Where do I buy? | Clear product, price, shipping, and exchange policy | Add-to-Cart, Conversion Rate, Orders |
+| **Retention** | Did I use it right? Will I buy again? | Usage guidance and after-sale support | Repeat Purchase Rate, Reviews |
+| **Advocacy** | I had a good experience | Encourage honest reviews and user content | Referral Orders, Reviews, UGC |
+
+## 📊 Marketing Mix (7Ps)
+
+| Element | NOVA Strategy |
+| :--- | :--- |
+| **Product** | Essential products across 3 categories, a focused range, color-coded packaging, and clear product information. |
+| **Price** | Accessible mid-range pricing, supported by bundles designed to achieve a **450 EGP** average order value. |
+| **Place** | Official website (main sales channel), WhatsApp Business Catalog, and social media platforms. |
+| **Promotion** | Educational content, customer reviews, influencer collaborations, targeted ads, and value bundles. |
+| **People** | A dedicated customer service team communicating with a friendly, supportive voice. |
+| **Process** | A streamlined buying journey backed by clear shipping and exchange policies. |
+| **Physical Evidence** | Clean color-coded packaging, the official website experience, and verified customer reviews. |
+
+## 📱 Marketing Strategy: Social Media Platforms
+
+### Social Media Objectives
+- **Awareness & Community:** Grow brand visibility and build an engaged personal care community.
+- **Education & Trust:** Simplify skin, hair, and body care through clear educational content and real experiences.
+- **Leads & Conversion:** Attract qualified prospects and drive consistent store sales.
+- **Retention:** Foster long-term loyalty and repeat purchases.
+
+### Target Platforms
+
+| Platform | Role | Content Focus |
+| :--- | :--- | :--- |
+| **Instagram** | Visual Branding & Engagement | Pinterest-style photography, cohesive visual grid, unboxing/experience Reels, educational carousels, and interactive Stories (polls & Q&As). |
+| **TikTok** | Reach & Discovery | Unboxings, first impressions, honest reviews, usage demos, quick tips & tricks, and brand-aligned trends. |
+| **Facebook** | Community & Conversion | Product visuals, customer reviews, short videos, bundle offers, and community discussion posts. |
+| **WhatsApp Business** | Customer Relationship & Sales | Priced product catalog, direct inquiry support, usage guidance, Status updates/offers, and post-purchase follow-ups. |
+| **YouTube** | Education & Trust | In-depth reviews, step-by-step usage guides, skincare/haircare routines, product comparisons, and Shorts. |
+| **Pinterest** | Visual Discovery & Traffic | Aesthetic product shots, self-care moodboards, ingredient infographics, routine ideas, and website traffic pins. |
+| **LinkedIn** | Professional Brand Awareness | Brand vision, company milestones, product launches, quality/innovation highlights, culture, and partnership opportunities. |
+
+## 📝 Content Strategy
+
+**Core Approach:** Visual content + educational guidance + real product experiences + community engagement.
+
+### Content Pillars
+
+| Pillar | Share | Includes |
+| :--- | :--- | :--- |
+| **Aesthetic Product Photography** | 30% | Clean, modern product visuals |
+| **Unboxing & First Impressions** | 20% | Box opening, packaging details, textures |
+| **Product Reviews & Experiences** | 20% | Real user feedback, practical usage |
+| **Educational Content** | 20% | Ingredients, benefits, comparisons, tips |
+| **Lifestyle & Engagement** | 10% | Daily routines, polls, audience questions |
+
+### Content Formats
+Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-form Videos, and Pinterest Pins.
+
