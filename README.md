@@ -1,4 +1,4 @@
-##NOVA
+## NOVA
 
 A new personal care brand in Egypt: skincare, haircare and body care.
 Built on one idea: Simple Self-Care.
