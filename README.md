@@ -65,11 +65,14 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 | **Key Partners** | Private Label manufacturers, shipping & packaging companies, content creators & micro-influencers, and digital ad platforms. |
 | **Cost Structure** | Direct product manufacturing costs (COGS), marketing & advertising spend, sales & marketing team salaries, shipping & packaging, and admin/setup costs. |
 
-## 🔗 Official Channels & Links
+## 🔗 Official Channels & Contact Info
 
-| Platform | Link |
+| Channel / Contact | Link / Details |
 | :--- | :--- |
+| **Google Drive (Project Files)** | [NOVA Drive Folder](https://drive.google.com/drive/folders/1npvxzhM5Z2yLAwKvCL9NnSMyz2V2Hlt5) |
 | **Website** | [NOVA Personal Care Website](https://sites.google.com/view/nova-personalcare) |
+| **Email** | nova.personal.care3001@gmail.com |
+| **Phone / WhatsApp** | 01104875232 |
 | **Instagram** | [@nova.personal.care3001](https://www.instagram.com/nova.personal.care3001?lqvp=MTkxemlwYWhjZGI0dA==) |
 | **Facebook** | [NOVA on Facebook](https://www.facebook.com/share/1AG33nbqEk/) |
 | **TikTok** | [@nova_care3001](https://www.tiktok.com/@nova_care3001) |
