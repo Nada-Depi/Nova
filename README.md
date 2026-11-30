@@ -6,7 +6,7 @@ Essential products, practical routines and clear guidance at accessible mid-rang
 
 ---
 
-Team Members
+## Team Members
 
 - Nada Mohamed Ammar Mahmoud Osman — Team Leader
 - Aya Sayed Abd Elaziz Nasr
@@ -15,13 +15,13 @@ Team Members
 
 ---
 
-Instructor
+# Instructor
 
 [Sameh Ibrahim]
 
 ---
 
-##Project Overview
+## Project Overview
 
  A new personal care brand in Egypt
 Essential products for everyday needs
@@ -31,13 +31,9 @@ Private Label, sold on the website and social media
 Price range: Accessible Mid-Range NOVA is a personal care and skincare brand offering simple and effective products designed to support everyday self-care for both men and women.
 
 
----
 
 
-
----
-
-Project Scope
+## Project Scope
 
 The project will cover:
 
@@ -53,7 +49,7 @@ The project will cover:
 
 ---
 
-Project Plan (5 Weeks)
+## Project Plan (5 Weeks)
 
 Week 1 — Research & Brand Analysis
 
@@ -97,6 +93,4 @@ Week 5 — Finalization & Presentation
 
 ---
 
-Project Status
 
-In Progress
