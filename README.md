@@ -1,24 +1,24 @@
 <img width="1672" height="941" alt="NOVA Skincare Collection Showcase" src="https://github.com/user-attachments/assets/5a503789-b650-4ce1-90fc-e335ae12be17" />
 
-## NOVA
+## NOVA ✨
 
 A new personal care brand in Egypt: skincare, haircare and body care.
 Built on one idea: Simple Self-Care.
 Essential products, practical routines and clear guidance at accessible mid-range prices.
 
 -----------------------------------------
-## Team Members
+## 🤝 Team Members
 
 - Nada Mohamed Ammar Mahmoud Osman — Team Leader
 - Aya Sayed Abd Elaziz Nasr
 - Nermeen Hesham Ali Abdehazim
 - Suzan Abdelkarim Mahmoud Mohamed
 ---
-# Instructor
+# 🎙️ Instructor
 
 [Sameh Ibrahim]
 
-## Project Scope
+## 🧩 Project Scope
 
 The project will cover:
 
@@ -42,6 +42,15 @@ The project will cover:
 | **Week 4** | **Content Creation & Optimization** | • Create, refine, and review content samples for brand consistency.<br>• Develop engagement-focused content ideas.<br>• Analyze expected performance and optimize the strategy. |
 | **Week 5** | **Finalization & Presentation** | • Review, finalize, and document all project components.<br>• Complete the final digital marketing strategy.<br>• Prepare and deliver the final presentation and recommendations. |
 
+## 📋 Roles & Agenda Deliverables
+
+| Agenda Part | Focus Area | Owner | Deliverable / Due |
+| :--- | :--- | :--- | :--- |
+| **Part 1: Brand & Market** | Brand Overview & BMC, Vision/Mission/Values/Story, Market Research & Competitors, Challenges & Opportunities | **Nada** | Part 1 Draft & Review |
+| **Part 2: Analysis, Audience & Identity** | SWOT & PEST, Target Audience/Personas/Pain Points, USP/Brand Personality/Brand Identity, Marketing Goals & Objectives | **Suzan** | Part 2 Draft & Review |
+| **Part 3: Strategy & Content** | SMART Goals & KPIs, Customer Journey/Marketing Mix/Platforms, Content Strategy/Plan/Headlines/Calendar | **Aya** | Part 3 Draft & Review |
+| **Part 4: Campaign & Execution** | Campaign Concept & Marketing Tactics, Accounts/Sample Content/Road Map, Implementation/Roles/Budget/Control | **Nermeen** | Part 4 Draft & Review |
+| **All Parts (1–4)** | Final alignment, consistency check, and presentation readiness | **Whole Team** | Final Submission & Presentation |
 
 ## 🔗 Official Channels & Contact Info
 
@@ -60,7 +69,7 @@ The project will cover:
 | **LinkedIn** | [NOVA Personal Care](https://www.linkedin.com/company/nova-personal-care) |
 
 
-## Project Overview
+## 🧭 Project Overview
 
  A new personal care brand in Egypt
 Essential products for everyday needs
