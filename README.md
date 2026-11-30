@@ -65,4 +65,15 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 | **Key Partners** | Private Label manufacturers, shipping & packaging companies, content creators & micro-influencers, and digital ad platforms. |
 | **Cost Structure** | Direct product manufacturing costs (COGS), marketing & advertising spend, sales & marketing team salaries, shipping & packaging, and admin/setup costs. |
 
+## 🔗 Official Channels & Links
 
+| Platform | Link |
+| :--- | :--- |
+| **Website** | [NOVA Personal Care Website](https://sites.google.com/view/nova-personalcare) |
+| **Instagram** | [@nova.personal.care3001](https://www.instagram.com/nova.personal.care3001?lqvp=MTkxemlwYWhjZGI0dA==) |
+| **Facebook** | [NOVA on Facebook](https://www.facebook.com/share/1AG33nbqEk/) |
+| **TikTok** | [@nova_care3001](https://www.tiktok.com/@nova_care3001) |
+| **YouTube** | [@Nova_Care-j9n](https://www.youtube.com/@Nova_Care-j9n) |
+| **Snapchat** | [nova-3001](https://www.snapchat.com/add/nova-3001) |
+| **Pinterest** | [novapersonalcare3001](https://www.pinterest.com/novapersonalcare3001/) |
+| **LinkedIn** | [NOVA Personal Care](https://www.linkedin.com/company/nova-personal-care) |
