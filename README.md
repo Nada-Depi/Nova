@@ -63,3 +63,4 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 | **Key Partners** | Private Label manufacturers, shipping & packaging companies, content creators & micro-influencers, and digital ad platforms. |
 | **Cost Structure** | Direct product manufacturing costs (COGS), marketing & advertising spend, sales & marketing team salaries, shipping & packaging, and admin/setup costs. |
 
+
