@@ -15,8 +15,7 @@ Essential products, practical routines and clear guidance at accessible mid-rang
 - Suzan Abdelkarim Mahmoud Mohamed
 ---
 # 🎙️ Instructor
-
-[Sameh Ibrahim]
+Dr.Sameh Ibrahim
 
 ## 🧩 Project Scope
 
