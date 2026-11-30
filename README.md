@@ -42,6 +42,24 @@ The project will cover:
 | **Week 4** | **Content Creation & Optimization** | • Create, refine, and review content samples for brand consistency.<br>• Develop engagement-focused content ideas.<br>• Analyze expected performance and optimize the strategy. |
 | **Week 5** | **Finalization & Presentation** | • Review, finalize, and document all project components.<br>• Complete the final digital marketing strategy.<br>• Prepare and deliver the final presentation and recommendations. |
 
+
+## 🔗 Official Channels & Contact Info
+
+| Channel / Contact | Link / Details |
+| :--- | :--- |
+| **Google Drive (Project Files)** | [NOVA Drive Folder](https://drive.google.com/drive/folders/1npvxzhM5Z2yLAwKvCL9NnSMyz2V2Hlt5) |
+| **Website** | [NOVA Personal Care Website](https://sites.google.com/view/nova-personalcare) |
+| **Email** | nova.personal.care3001@gmail.com |
+| **Phone / WhatsApp** | 01104875232 |
+| **Instagram** | [@nova.personal.care3001](https://www.instagram.com/nova.personal.care3001?lqvp=MTkxemlwYWhjZGI0dA==) |
+| **Facebook** | [NOVA on Facebook](https://www.facebook.com/share/1AG33nbqEk/) |
+| **TikTok** | [@nova_care3001](https://www.tiktok.com/@nova_care3001) |
+| **YouTube** | [@Nova_Care-j9n](https://www.youtube.com/@Nova_Care-j9n) |
+| **Snapchat** | [nova-3001](https://www.snapchat.com/add/nova-3001) |
+| **Pinterest** | [novapersonalcare3001](https://www.pinterest.com/novapersonalcare3001/) |
+| **LinkedIn** | [NOVA Personal Care](https://www.linkedin.com/company/nova-personal-care) |
+
+
 ## Project Overview
 
  A new personal care brand in Egypt
@@ -64,19 +82,3 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 | **Key Activities** | Third-party manufacturing & quality testing, content creation & social media management, paid ads & influencer marketing, customer service, and KPI tracking. |
 | **Key Partners** | Private Label manufacturers, shipping & packaging companies, content creators & micro-influencers, and digital ad platforms. |
 | **Cost Structure** | Direct product manufacturing costs (COGS), marketing & advertising spend, sales & marketing team salaries, shipping & packaging, and admin/setup costs. |
-
-## 🔗 Official Channels & Contact Info
-
-| Channel / Contact | Link / Details |
-| :--- | :--- |
-| **Google Drive (Project Files)** | [NOVA Drive Folder](https://drive.google.com/drive/folders/1npvxzhM5Z2yLAwKvCL9NnSMyz2V2Hlt5) |
-| **Website** | [NOVA Personal Care Website](https://sites.google.com/view/nova-personalcare) |
-| **Email** | nova.personal.care3001@gmail.com |
-| **Phone / WhatsApp** | 01104875232 |
-| **Instagram** | [@nova.personal.care3001](https://www.instagram.com/nova.personal.care3001?lqvp=MTkxemlwYWhjZGI0dA==) |
-| **Facebook** | [NOVA on Facebook](https://www.facebook.com/share/1AG33nbqEk/) |
-| **TikTok** | [@nova_care3001](https://www.tiktok.com/@nova_care3001) |
-| **YouTube** | [@Nova_Care-j9n](https://www.youtube.com/@Nova_Care-j9n) |
-| **Snapchat** | [nova-3001](https://www.snapchat.com/add/nova-3001) |
-| **Pinterest** | [novapersonalcare3001](https://www.pinterest.com/novapersonalcare3001/) |
-| **LinkedIn** | [NOVA Personal Care](https://www.linkedin.com/company/nova-personal-care) |
