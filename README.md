@@ -102,4 +102,23 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 - **Mission:** To offer essential products for skin, hair, and body with suitable quality and mid-range prices, paired with clear information that helps customers build a practical routine suited to their lives.
 ```[cite: 10, 15]
 
+## Brand Values
 
+| Value | Core Principle |
+| :--- | :--- |
+| **Simplicity** | Short routines, essential products, and plain language. |
+| **Trust & Transparency** | Clear ingredients, honest benefits, and authentic reviews. |
+| **Practicality** | Everyday essentials designed to fit real daily lives. |
+| **Care** | Guiding and supporting customers rather than just selling. |
+| **Inclusivity** | Accessible self-care designed for both women and men. |
+| **Accessible Value** | Reliable quality at fair, mid-range pricing. |
+| **Knowledge** | Helping people understand what they apply to their skin, hair, and body. |
+
+## Brand Story
+
+On personal care shelves today, there are too many products, too many steps, and too much conflicting advice. People stand in front of the shelf asking: *Where do I start? What is right for me?*
+
+NOVA brings self-care back to its origin—simple, practical, and within everyone's reach. We focus on the **essentials** people truly need for skin, hair, and body, explain every product clearly, and help customers build a **routine** they can actually stick to at a fair price.
+
+> **Not more products. The right products.** — We don't tell you to buy more; we tell you to buy right.
+```[cite: 10, 11, 16, 17]
