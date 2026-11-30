@@ -5,7 +5,7 @@
   <p><em>Not more products. The right products.</em></p>
 </div>
                                               
-## NOVA ✨
+## NOVA 
 
 A new personal care brand in Egypt: skincare, haircare and body care.
 Built on one idea: Simple Self-Care.
@@ -95,3 +95,11 @@ Price range: Accessible Mid-Range NOVA is a personal care and skincare brand off
 | **Key Activities** | Third-party manufacturing & quality testing, content creation & social media management, paid ads & influencer marketing, customer service, and KPI tracking. |
 | **Key Partners** | Private Label manufacturers, shipping & packaging companies, content creators & micro-influencers, and digital ad platforms. |
 | **Cost Structure** | Direct product manufacturing costs (COGS), marketing & advertising spend, sales & marketing team salaries, shipping & packaging, and admin/setup costs. |
+
+## Vision & Mission
+
+- **Vision:** To be a trusted personal care brand in Egypt, helping people choose the right products for them and making daily care simpler and easier to sustain.
+- **Mission:** To offer essential products for skin, hair, and body with suitable quality and mid-range prices, paired with clear information that helps customers build a practical routine suited to their lives.
+```[cite: 10, 15]
+
+
