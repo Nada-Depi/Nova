@@ -23,21 +23,20 @@ Essential products, practical routines and clear guidance at accessible mid-rang
 Dr.Sameh Ibrahim
 
 
-## 📑 Table of Contents
+## 📌 Table of Contents
 
 | Part 1 | Part 2 | Part 3 |
 | :--- | :--- | :--- |
-| 1. 🎯 `Project Scope` | 11. ⚖️ `SWOT Analysis` | 21. 🛤️ `Customer Journey` |
-| 2. 🗓️ `Project Work Plan (5 Weeks)` | 12. 🌍 `PEST Analysis` | 22. 🧩 `Marketing Mix (7Ps)` |
-| 3. 📝 `Agenda Part` | 13. 👥 `Target Audience` | 23. 📱 `Marketing Strategy: Social Media Platforms` |
-| 4. 📲 `Official Channels & Contact Info` | 14. 🙋‍♀️ `Buyer Personas` | 24. 🧭 `Content Strategy & Direction` |
-| 5. 🔍 `Project Overview` | 15. 💬 `Customer Pain Points` | 25. ✍️ `Content Plan: Visual & Written` |
-| 6. 🧩 `Business Model Canvas` | 16. ⭐ `USP & Positioning` | 26. 📅 `Content Calendar` |
-| 7. 🎯 `Vision & Mission` | 17. 🎙️ `Brand Personality & Tone of Voice` | 27. 🗺️ `Road Map` |
-| 8. 📖 `Brand Story` | 18. 🎨 `Brand Identity: Colors & Color Theory` | 28. 🚀 `Implementation (Action Plan)` |
-| 9. 📊 `Market Research` | 19. 🌿 `Color Theory & Brand Alignment` | 29. 💰 `Budget` |
-| 10. 🥊 `Competitor Analysis` | 20. 📈 `Marketing Objectives` | 30. 🛠️ `Tools & Tech Stack` |
-
+| 1. `Project Scope` | 11. `SWOT Analysis` | 21. `Customer Journey` |
+| 2. `Project Work Plan (5 Weeks)` | 12. `PEST Analysis` | 22. `Marketing Mix (7Ps)` |
+| 3. `Agenda Part` | 13. `Target Audience` | 23. `Marketing Strategy: Social Media Platforms` |
+| 4. `Official Channels & Contact Info` | 14. `Buyer Personas` | 24. `Content Strategy & Direction` |
+| 5. `Project Overview` | 15. `Customer Pain Points` | 25. `Content Plan: Visual & Written` |
+| 6. `Business Model Canvas` | 16. `USP & Positioning` | 26. `Content Calendar` |
+| 7. `Vision & Mission` | 17. `Brand Personality & Tone of Voice` | 27. `Road Map` |
+| 8. `Brand Story` | 18. `Brand Identity: Colors & Color Theory` | 28. `Implementation (Action Plan)` |
+| 9. `Market Research` | 19. `Color Theory & Brand Alignment` | 29. `Budget` |
+| 10. `Competitor Analysis` | 20. `Marketing Objectives` | 30. `Tools & Tech Stack` |
 ---
 
 
