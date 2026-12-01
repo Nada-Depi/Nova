@@ -25,19 +25,105 @@ Dr.Sameh Ibrahim
 
 ## 📌 Table of Contents
 
-| Part 1 | Part 2 | Part 3 |
-| :--- | :--- | :--- |
-| 1. `Project Scope` | 11. `SWOT Analysis` | 21. `Customer Journey` |
-| 2. `Project Work Plan (5 Weeks)` | 12. `PEST Analysis` | 22. `Marketing Mix (7Ps)` |
-| 3. `Agenda Part` | 13. `Target Audience` | 23. `Marketing Strategy: Social Media Platforms` |
-| 4. `Official Channels & Contact Info` | 14. `Buyer Personas` | 24. `Content Strategy & Direction` |
-| 5. `Project Overview` | 15. `Customer Pain Points` | 25. `Content Plan: Visual & Written` |
-| 6. `Business Model Canvas` | 16. `USP & Positioning` | 26. `Content Calendar` |
-| 7. `Vision & Mission` | 17. `Brand Personality & Tone of Voice` | 27. `Road Map` |
-| 8. `Brand Story` | 18. `Brand Identity: Colors & Color Theory` | 28. `Implementation (Action Plan)` |
-| 9. `Market Research` | 19. `Color Theory & Brand Alignment` | 29. `Budget` |
-| 10. `Competitor Analysis` | 20. `Marketing Objectives` | 30. `Tools & Tech Stack` |
+1. [Project Scope](#project-scope)
+2. [Project Work Plan (5 Weeks)](#project-work-plan-5-weeks)
+3. [Agenda Part](#agenda-part)
+4. [Official Channels & Contact Info](#official-channels--contact-info)
+5. [Project Overview](#project-overview)
+6. [Business Model Canvas](#business-model-canvas)
+7. [Vision & Mission](#vision--mission)
+8. [Brand Story](#brand-story)
+9. [Market Research](#market-research)
+10. [Competitor Analysis](#competitor-analysis)
+11. [SWOT Analysis](#swot-analysis)
+12. [PEST Analysis](#pest-analysis)
+13. [Target Audience](#target-audience)
+14. [Buyer Personas](#buyer-personas)
+15. [Customer Pain Points](#customer-pain-points)
+16. [USP & Positioning](#usp--positioning)
+17. [Brand Personality & Tone of Voice](#brand-personality--tone-of-voice)
+18. [Brand Identity: Colors & Color Theory](#brand-identity-colors--color-theory)
+19. [Color Theory & Brand Alignment](#color-theory--brand-alignment)
+20. [Marketing Objectives](#marketing-objectives)
+21. [Customer Journey](#customer-journey)
+22. [Marketing Mix (7Ps)](#marketing-mix-7ps)
+23. [Marketing Strategy: Social Media Platforms](#marketing-strategy-social-media-platforms)
+24. [Content Strategy & Direction](#content-strategy--direction)
+25. [Content Plan: Visual & Written](#content-plan-visual--written)
+26. [Content Calendar](#content-calendar)
+27. [Road Map](#road-map)
+28. [Implementation (Action Plan)](#implementation-action-plan)
+29. [Budget](#budget)
+30. [Tools & Tech Stack](#tools--tech-stack)
+
+31. [Campaign Report](#campaign-report)
+
 ---
+
+## Project Scope
+
+## Project Work Plan (5 Weeks)
+
+## Agenda Part
+
+## Official Channels & Contact Info
+
+## Project Overview
+
+## Business Model Canvas
+
+## Vision & Mission
+
+## Brand Story
+
+## Market Research
+
+## Competitor Analysis
+
+## SWOT Analysis
+
+## PEST Analysis
+
+## Target Audience
+
+## Buyer Personas
+
+
+## Customer Pain Points
+
+## USP & Positioning
+
+## Brand Personality & Tone of Voice
+
+## Brand Identity: Colors & Color Theory
+
+## Color Theory & Brand Alignment
+
+## Marketing Objectives
+
+## Customer Journey
+
+## Marketing Mix (7Ps)
+
+## Marketing Strategy: Social Media Platforms
+
+## Content Strategy & Direction
+
+## Content Plan: Visual & Written
+
+## Content Calendar
+
+## Road Map
+
+## Implementation (Action Plan)
+
+## Budget
+
+## Tools & Tech Stack
+
+
+## Campaign Report
+
 
 
 ## 🧩 Project Scope
@@ -469,14 +555,203 @@ Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-for
 
 ---
 
+## Campaign Report | NOVA's First Ad Campaign Performance
+**Campaign:** `New Engagement_NOVA campaign` (Facebook & Instagram, November 17–23, 2026)
+
+### 1. Campaign Data
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Campaign Name** | New Engagement_NOVA campaign | — |
+| **Objective** | Engagement | Result measured as Interactions |
+| **Platforms** | Facebook & Instagram | Also served 24 Impressions on Threads |
+| **Start & End Date** | November 17–23, 2026 | 7 days |
+| **Budget** | EGP 1,400 | EGP 200 per day × 7 days |
+| **Amount Spent** | EGP 1,228.04 | 87.7% of budget (EGP 171.96 remaining) |
+| **Number of Ads** | 6 Ads | In a single Campaign |
+| **Attribution Setting** | 7-day click | Rest of the setting is cut off in the screenshot (All conversions) |
+
+---
+
+### 2. Results
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Results** | 591 Interactions | — |
+| **Cost per Result** | EGP 2.08 | Per Interaction |
+
+---
+
+### 3. Reach
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Reach** | 7,322 | Number of unique people who saw the ad |
+| **Impressions** | 10,249 | Total number of times the ad was shown |
+| **Frequency** | 1.40 | Average number of times each person saw the ad |
+| **CPM** | EGP 119.82 | Cost per 1,000 Impressions |
+
+---
+
+### 4. Engagement
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Post Engagements** | 1,150 | — |
+| **Post Reactions** | 569 | — |
+| **Post Comments** | 2 | — |
+| **Post Shares** | 16 | — |
+| **Post Saves** | 4 | — |
+| **Cost per Post Engagement** | EGP 1.07 | — |
+| **Facebook Page Likes** | 4 | — |
+| **Instagram Follows** | 2 | — |
+| **Engagement Rate** | 15.71% | Calculated: 1,150 ÷ 7,322 |
+
+---
+
+### 5. Clicks
+
+| Item | Value | Note |
+| :--- | :--- | :--- |
+| **Link Clicks** | 13 | — |
+| **CTR (Link)** | 0.13% | Calculated: 13 ÷ 10,249 Impressions |
+| **CPC (Link)** | EGP 94.46 | Cost per Link Click |
+| **Clicks (All)** | 466 | — |
+| **CTR (All)** | 4.55% | From Ads Manager |
+
+> **Note:** The campaign objective was Engagement, not Traffic, so Link Clicks were not the result the campaign was optimizing for.
+
+---
+
+### 6. Ad-Level Performance
+
+#### Core Delivery & Engagement Metrics
+
+| Ad | Spent | Results | Cost / Result | Reach | Impr. | Post Eng. | Cost / Eng. | Link Clicks | CTR (All) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Content 1** | 33.02 | 5 | 6.60 | 378 | 409 | 36 | 0.92 | 1 | 0.49% |
+| **Content 2** | 504.65 | 261 | 1.93 | 3,596 | 4,390 | 773 | 0.65 | 4 | 4.69% |
+| **Content 3** | 30.14 | 6 | 5.02 | 348 | 409 | 7 | 4.31 | 1 | 0.73% |
+| **Content 4** | 270.09 | 140 | 1.93 | 1,980 | 2,643 | 147 | 1.84 | 5 | 4.43% |
+| **Content 5** | 191.10 | 104 | 1.84 | 531 | 738 | 110 | 1.74 | 2 | 11.25% |
+| **Content 6** | 199.04 | 75 | 2.65 | 1,372 | 1,660 | 77 | 2.58 | — | 3.31% |
+
+#### Detailed Interactions & Cost Efficiency
+
+| Ad | Frequency | CPM | Reactions | Comments | Shares | Saves | FB Likes | IG Follows | CPC (Link) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Content 1** | 1.08 | 80.73 | 5 | — | — | — | — | — | 33.02 |
+| **Content 2** | 1.22 | 114.95 | 252 | — | 6 | 3 | 1 | — | 126.16 |
+| **Content 3** | 1.18 | 73.69 | 6 | — | — | — | — | — | 30.14 |
+| **Content 4** | 1.33 | 102.19 | 134 | — | 6 | — | 1 | 2 | 54.02 |
+| **Content 5** | 1.39 | 258.94 | 101 | 1 | 2 | — | 2 | — | 95.55 |
+| **Content 6** | 1.21 | 119.90 | 71 | 1 | 2 | 1 | — | — | — |
+
+#### Ad Relevance Diagnostics
+
+| Ad | Quality Ranking | Engagement Rate Ranking | Conversion Rate Ranking | Impressions |
+| :--- | :--- | :--- | :--- | :--- |
+| **Content 1** | — | — | — | 409 |
+| **Content 2** | Below average (Bottom 35%) | Below average | Below average (Bottom 35%) | 4,390 |
+| **Content 3** | — | — | — | 409 |
+| **Content 4** | Above average | Average | Below average (Bottom 20%) | 2,643 |
+| **Content 5** | Below average (Bottom 10%) | Above average | Below average (Bottom 35%) | 738 |
+| **Content 6** | Below average (Bottom 10%) | Below average (Bottom 20%) | Below average (Bottom 35%) | 1,661 |
+
+*All amounts are in Egyptian Pounds (EGP). A dash (`—`) means Ads Manager recorded no value.*
+
+---
+
+### 7. Breakdown (November 17–23)
+
+#### 7.1 Platform
+
+| Platform | Impressions | Reach | Share of Impressions |
+| :--- | :--- | :--- | :--- |
+| **Facebook** | 9.59K | 6.81K | ~94% |
+| **Instagram** | 638 | 466 | ~6% |
+| **Threads** | 24 | 21 | Less than 1% |
+
+#### 7.2 Placement
+
+| Placement | Impressions | Reach |
+| :--- | :--- | :--- |
+| **Feed** | 3.82K | 2.52K |
+| **Facebook Reels** | 3.31K | 2.50K |
+| **Marketplace** | 2.24K | 1.97K |
+| **Search results** | 403 | 367 |
+| **Instagram Reels** | 304 | 236 |
+| **Facebook Stories** | 105 | 94 |
+
+#### 7.3 Age
+
+| Age | Impressions | Reach | Share of Impressions |
+| :--- | :--- | :--- | :--- |
+| **18–24** | 1.58K | 1.20K | ~15% |
+| **25–34** | 3.86K | 2.83K | ~38% |
+| **35–44** | 2.69K | 1.86K | ~26% |
+| **45–54** | 1.30K | 940 | ~13% |
+| **55–64** | 515 | 354 | ~5% |
+| **65+** | 299 | 206 | ~3% |
+
+#### 7.4 Gender
+
+| Gender | Impressions | Reach | Share of Impressions |
+| :--- | :--- | :--- | :--- |
+| **Female** | 6.22K | 4.06K | ~61% |
+| **Male** | 4.00K | 3.24K | ~39% |
+| **Uncategorized** | 34 | 28 | Less than 1% |
+
+#### 7.5 Region
+
+| Region | Reach | Impressions | Share of Impressions |
+| :--- | :--- | :--- | :--- |
+| **Cairo Governorate** | 6,325 | 8,740 | ~85% |
+| **Giza Governorate** | 1,112 | 1,508 | ~15% |
+| **Unknown** | — | 1 | Less than 1% |
+
+> **Note:** Total Impressions (10,249) match the campaign total. Total Reach is slightly higher than the campaign total (7,322) because the same person can be counted in more than one region.
+
+---
+
+### 8. Key Insights from the Numbers
+
+* **Top Performer:** Content 2 generated **773 Post Engagements** (~67% of the total) while using 41% of the spend, achieving the lowest Cost per Post Engagement (**EGP 0.65**).
+* **Underperforming Ads:** Content 1 and Content 3 were the two weakest ads, with Cost per Result of **EGP 6.60** and **EGP 5.02**, and CTR (All) below **1%**.
+* **High Click-Through vs. High CPM:** Content 5 achieved the highest CTR (All) (**11.25%**), but also had the highest CPM (**EGP 258.94**) and low Reach (**531**).
+* **Platform Distribution:** Facebook delivered about **94%** of Impressions, while Instagram delivered only about **6%**.
+* **Engagement Composition:** Most of the Engagement came from Reactions (**569** of 1,150), with only **2** Comments and **4** Saves.
+* **Engagement Rate Benchmark:** Engagement Rate (**15.71%**) exceeded the plan's target (3%), though it reflects paid campaign performance rather than Organic Posts.
+* **Reach Progress:** Campaign Reach (**7,322**) represents about **37%** of the 20,000 Reach target for the first 3 months.
+* **Geographic Concentration:** The campaign reached Cairo and Giza only — Cairo accounted for about **85%** of Impressions and Giza about **15%**.
+* **Gender Split:** Women accounted for about **61%** of Impressions (Reach of **4.06K** vs. **3.24K** for men).
+* **Age Concentration:** The largest age group was **25–34** (~38% of Impressions), followed by **35–44** (~26%), while ages **55+** made up only ~8%.
+
+---
+
+### 9. Campaign Recommendations
+
+1. **Audience Segmentation:** Split the campaign into two independent campaigns—one targeting women and one targeting men—each with its own Saved Audience.  
+   * **Rationale:** Men received about 39% of Impressions despite not being part of the targeting. Separating the campaigns gives full control over budget allocation and allows tailoring the message to each audience.
+2. **Retargeting Engaged Audiences:** Build a Custom Audience from people who have previously engaged with NOVA and target them with Bundle ads.  
+   * **Rationale:** The campaign generated 1,150 Post Engagements, creating a warm audience familiar with the brand and more likely to convert, while Bundles increase Average Order Value.
+3. **Performance-Based Budget Allocation:** Increase budget on the best-performing Ads and Ad Sets, and pause underperforming ads after a sufficient testing period.  
+   * **Rationale:** Concentrating spend on ads that deliver real results improves overall Cost per Result compared to splitting the budget evenly.
+4. **Monitor Frequency and Refresh Creatives:** Rotate content when Frequency rises and CTR starts to drop to prevent Ad Fatigue and maintain audience engagement.
+5. **Diversify Content Formats:** Mix Reels, Carousels, and Static Images, and produce 10–15 second Short Videos for the remaining products.  
+   * **Rationale:** Testing multiple formats identifies which drives the highest engagement and builds on the success of the Vanilla video.
+```[cite: 1]
+
+
+---
+
 <div align="center">
 
-**NOVA** | Simple everyday care, made clear.<br>
+**NOVA** | Simple self-care, everyday confidence.<br>
 Digital Marketing Strategy Project<br>
 Under Supervision of **Dr. Sameh Ibrahim**<br>
 **Team 2** | Digital Marketing Specialist Track
 
 </div>
 
-<img width="2048" height="768" alt="NOVA Skincare Friends in Bloom" src="https://github.com/user-attachments/assets/1b4469b7-b933-4f28-80a7-fa53735e601d" />
-
+<img width="2048" height="768" alt="NOVA Skincare Friends in Bloom" src="https://github.com/user-attachments/assets/558e801b-1680-451e-9b72-46c25e808e92" />
