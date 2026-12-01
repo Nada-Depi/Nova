@@ -81,7 +81,7 @@ The project will cover:
 
 | Channel / Contact | Link / Details |
 | :--- | :--- |
-| **Google Drive (Project Files)** | [NOVA Drive Folder](https://drive.google.com/drive/folders/1npvxzhM5Z2yLAwKvCL9NnSMyz2V2Hlt5) |
+| **Google Drive (Project Files)** | [NOVA Drive Folder](https://drive.google.com/drive/folders/1fUPzI64ia2Hbj3r-CDiaJEyDCt9irOKl?usp=drive_link) |
 | **Website** | [NOVA Personal Care Website](https://sites.google.com/view/nova-personalcare) |
 | **Email** | nova.personal.care3001@gmail.com |
 | **Phone / WhatsApp** | 01104875232 |
