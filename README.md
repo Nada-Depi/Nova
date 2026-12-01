@@ -25,38 +25,19 @@ Dr.Sameh Ibrahim
 
 ## 📌 Table of Contents
 
-1. [Project Scope](#project-scope)
-2. [Project Work Plan (5 Weeks)](#project-work-plan-5-weeks)
-3. [Agenda Part](#agenda-part)
-4. [Official Channels & Contact Info](#official-channels--contact-info)
-5. [Project Overview](#project-overview)
-6. [Business Model Canvas](#business-model-canvas)
-7. [Vision & Mission](#vision--mission)
-8. [Brand Story](#brand-story)
-9. [Market Research](#market-research)
-10. [Competitor Analysis](#competitor-analysis)
-11. [SWOT Analysis](#swot-analysis)
-12. [PEST Analysis](#pest-analysis)
-13. [Target Audience](#target-audience)
-14. [Buyer Personas](#buyer-personas)
-15. [Customer Pain Points](#customer-pain-points)
-16. [USP & Positioning](#usp--positioning)
-17. [Brand Personality & Tone of Voice](#brand-personality--tone-of-voice)
-18. [Brand Identity: Colors & Color Theory](#brand-identity-colors--color-theory)
-19. [Color Theory & Brand Alignment](#color-theory--brand-alignment)
-20. [Marketing Objectives](#marketing-objectives)
-21. [Customer Journey](#customer-journey)
-22. [Marketing Mix (7Ps)](#marketing-mix-7ps)
-23. [Marketing Strategy: Social Media Platforms](#marketing-strategy-social-media-platforms)
-24. [Content Strategy & Direction](#content-strategy--direction)
-25. [Content Plan: Visual & Written](#content-plan-visual--written)
-26. [Content Calendar](#content-calendar)
-27. [Road Map](#road-map)
-28. [Implementation (Action Plan)](#implementation-action-plan)
-29. [Budget](#budget)
-30. [Tools & Tech Stack](#tools--tech-stack)
-
-31. [Campaign Report](#campaign-report)
+| Part 1 | Part 2 | Part 3 |
+| :--- | :--- | :--- |
+| 1. `Project Scope` | 12. `PEST Analysis` | 22. `Marketing Mix (7Ps)` |
+| 2. `Project Work Plan (5 Weeks)` | 13. `Target Audience` | 23. `Marketing Strategy: Social Media Platforms` |
+| 3. `Agenda Part` | 14. `Buyer Personas` | 24. `Content Strategy & Direction` |
+| 4. `Official Channels & Contact Info` | 15. `Customer Pain Points` | 25. `Content Plan: Visual & Written` |
+| 5. `Project Overview` | 16. `USP & Positioning` | 26. `Content Calendar` |
+| 6. `Business Model Canvas` | 17. `Brand Personality & Tone of Voice` | 27. `Road Map` |
+| 7. `Vision & Mission` | 18. `Brand Identity: Colors & Color Theory` | 28. `Implementation (Action Plan)` |
+| 8. `Brand Story` | 19. `Color Theory & Brand Alignment` | 29. `Budget` |
+| 9. `Market Research` | 20. `Marketing Objectives` | 30. `Tools & Tech Stack` |
+| 10. `Competitor Analysis` | 21. `Customer Journey` | 31. `Campaign Report` |
+| 11. `SWOT Analysis` | — | — |
 
 ---
 
