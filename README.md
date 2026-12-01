@@ -93,12 +93,7 @@ The project will cover:
 
 ## 🧭 Project Overview
 
- A new personal care brand in Egypt
-Essential products for everyday needs
-Simple self-care, not complicated or time-consuming
-Current stage: build awareness and trust
-Private Label, sold on the website and social media
-Price range: Accessible Mid-Range NOVA is a personal care and skincare brand offering simple and effective products designed to support everyday self-care for both men and women.
+ NOVA is a personal care and skincare brand based in Egypt, offering simple and accessible daily products designed to support everyday self-care for both men and women. Built around practical routines, brand awareness, and trust, the project outlines a complete digital marketing strategy covering market and competitor research, target audience definition, brand positioning and identity, content planning, channel strategy, implementation roadmap, budget, and marketing tools.
 
 ## 📊 Business Model Canvas
 
