@@ -22,6 +22,39 @@ Essential products, practical routines and clear guidance at accessible mid-rang
 # 🎙️ Instructor
 Dr.Sameh Ibrahim
 
+## 📌 Table of Contents
+
+1. [Project Scope](#project-scope)
+2. [Project Work Plan (5 Weeks)](#project-work-plan-5-weeks)
+3. [Agenda Part](#agenda-part)
+4. [Official Channels & Contact Info](#official-channels--contact-info)
+5. [Project Overview](#project-overview)
+6. [Business Model Canvas](#business-model-canvas)
+7. [Vision & Mission](#vision--mission)
+8. [Brand Story](#brand-story)
+9. [Market Research](#market-research)
+10. [Competitor Analysis](#competitor-analysis)
+11. [SWOT Analysis](#swot-analysis)
+12. [PEST Analysis](#pest-analysis)
+13. [Target Audience](#target-audience)
+14. [Buyer Personas](#buyer-personas)
+15. [Customer Pain Points](#customer-pain-points)
+16. [USP & Positioning](#usp--positioning)
+17. [Brand Personality & Tone of Voice](#brand-personality--tone-of-voice)
+18. [Brand Identity: Colors & Color Theory](#brand-identity-colors--color-theory)
+19. [Color Theory & Brand Alignment](#color-theory--brand-alignment)
+20. [Marketing Objectives](#marketing-objectives)
+21. [Customer Journey](#customer-journey)
+22. [Marketing Mix (7Ps)](#marketing-mix-7ps)
+23. [Marketing Strategy: Social Media Platforms](#marketing-strategy-social-media-platforms)
+24. [Content Strategy & Direction](#content-strategy--direction)
+25. [Content Plan: Visual & Written](#content-plan-visual--written)
+26. [Content Calendar](#content-calendar)
+27. [Road Map](#road-map)
+28. [Implementation (Action Plan)](#implementation-action-plan)
+29. [Budget](#budget)
+30. [Tools & Tech Stack](#tools--tech-stack)
+
 ## 🧩 Project Scope
 
 The project will cover:
@@ -464,3 +497,6 @@ Under Supervision of **Dr. Sameh Ibrahim**<br>
 **Team 2** | Digital Marketing Specialist Track
 
 </div>
+
+<img width="2048" height="768" alt="NOVA Skincare Friends in Bloom" src="https://github.com/user-attachments/assets/1b4469b7-b933-4f28-80a7-fa53735e601d" />
+
