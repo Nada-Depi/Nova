@@ -60,70 +60,6 @@ Dr.Sameh Ibrahim
 
 ---
 
-## Project Scope
-
-## Project Work Plan (5 Weeks)
-
-## Agenda Part
-
-## Official Channels & Contact Info
-
-## Project Overview
-
-## Business Model Canvas
-
-## Vision & Mission
-
-## Brand Story
-
-## Market Research
-
-## Competitor Analysis
-
-## SWOT Analysis
-
-## PEST Analysis
-
-## Target Audience
-
-## Buyer Personas
-
-
-## Customer Pain Points
-
-## USP & Positioning
-
-## Brand Personality & Tone of Voice
-
-## Brand Identity: Colors & Color Theory
-
-## Color Theory & Brand Alignment
-
-## Marketing Objectives
-
-## Customer Journey
-
-## Marketing Mix (7Ps)
-
-## Marketing Strategy: Social Media Platforms
-
-## Content Strategy & Direction
-
-## Content Plan: Visual & Written
-
-## Content Calendar
-
-## Road Map
-
-## Implementation (Action Plan)
-
-## Budget
-
-## Tools & Tech Stack
-
-
-## Campaign Report
-
 
 
 ## 🧩 Project Scope
@@ -740,18 +676,17 @@ Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-for
 4. **Monitor Frequency and Refresh Creatives:** Rotate content when Frequency rises and CTR starts to drop to prevent Ad Fatigue and maintain audience engagement.
 5. **Diversify Content Formats:** Mix Reels, Carousels, and Static Images, and produce 10–15 second Short Videos for the remaining products.  
    * **Rationale:** Testing multiple formats identifies which drives the highest engagement and builds on the success of the Vanilla video.
-```[cite: 1]
+[cite: 1]
 
-
----
+<hr>
 
 <div align="center">
 
-**NOVA** | Simple self-care, everyday confidence.<br>
+<b>NOVA</b> | Simple everyday care, made clear.<br>
 Digital Marketing Strategy Project<br>
-Under Supervision of **Dr. Sameh Ibrahim**<br>
-**Team 2** | Digital Marketing Specialist Track
+Under Supervision of <b>Dr. Sameh Ibrahim</b><br>
+<b>Team 2</b> | Digital Marketing Specialist Track
 
 </div>
 
-<img width="2048" height="768" alt="NOVA Skincare Friends in Bloom" src="https://github.com/user-attachments/assets/558e801b-1680-451e-9b72-46c25e808e92" />
+<img width="2048" height="768" alt="NOVA Skincare Friends in Bloom" src="https://github.com/user-attachments/assets/483182cf-49a2-429d-a1ef-393d096f8e76" />
