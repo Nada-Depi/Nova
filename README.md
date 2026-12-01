@@ -22,6 +22,7 @@ Essential products, practical routines and clear guidance at accessible mid-rang
 # 🎙️ Instructor
 Dr.Sameh Ibrahim
 
+
 ## 📌 Table of Contents
 
 1. [Project Scope](#project-scope)
@@ -54,6 +55,8 @@ Dr.Sameh Ibrahim
 28. [Implementation (Action Plan)](#implementation-action-plan)
 29. [Budget](#budget)
 30. [Tools & Tech Stack](#tools--tech-stack)
+
+
 ## 🧩 Project Scope
 
 The project will cover:
