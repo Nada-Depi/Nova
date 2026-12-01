@@ -442,3 +442,25 @@ Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-for
 - **Contribution per Order:** $450 \times 50\% = 225\text{ EGP}$
 - **Target CAC:** $18,000 \div 175\text{ customers} \approx 103\text{ EGP}$ ($102.86\text{ EGP}$)
 - **Payback & Growth:** A new customer covers acquisition cost on the first order, and net profit scales with repeat purchases.
+
+## 🛠️ Tools & Tech Stack
+
+| Category | Tools | Usage in NOVA |
+| :--- | :--- | :--- |
+| **AI & Research** | ChatGPT, Gemini, Claude, NotebookLM, Google Trends | Market research, content ideation, copywriting, strategy organization, and trend tracking |
+| **Visuals & Media Creation** | Canva, Google Flow | Social media templates, carousels, visual branding, product mockups, and video storyboards |
+| **Website & Presentations** | Google Sites, PowerPoint | Landing page/storefront setup and brand strategy presentations |
+| **Social Media & Paid Ads** | Meta Business Suite, Meta Ads Manager | Content scheduling, community messaging, campaign setup, audience targeting, and performance tracking |
+
+---
+
+---
+
+<div align="center">
+
+**NOVA** | Simple everyday care, made clear.<br>
+Digital Marketing Strategy Project<br>
+Under Supervision of **Dr. Sameh Ibrahim**<br>
+**Team 2** | Digital Marketing Specialist Track
+
+</div>
