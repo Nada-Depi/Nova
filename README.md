@@ -54,7 +54,6 @@ Dr.Sameh Ibrahim
 28. [Implementation (Action Plan)](#implementation-action-plan)
 29. [Budget](#budget)
 30. [Tools & Tech Stack](#tools--tech-stack)
-
 ## 🧩 Project Scope
 
 The project will cover:
