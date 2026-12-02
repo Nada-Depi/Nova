@@ -82,6 +82,7 @@ The project will cover:
 | Channel / Contact | Link / Details |
 | :--- | :--- |
 | **Google Drive (Project Files)** | [NOVA Drive Folder](https://drive.google.com/drive/folders/1fUPzI64ia2Hbj3r-CDiaJEyDCt9irOKl?usp=drive_link) |
+| **Canva Presentation** | [NOVA Presentation on Canva](https://canva.link/yx01rw0hna5gc80) |
 | **Website** | [NOVA Personal Care Website](https://sites.google.com/view/nova-personalcare) |
 | **Email** | nova.personal.care3001@gmail.com |
 | **Phone / WhatsApp** | 01104875232 |
@@ -656,7 +657,7 @@ Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-for
    * **Rationale:** Concentrating spend on ads that deliver real results improves overall Cost per Result compared to splitting the budget evenly.
 4. **Monitor Frequency and Refresh Creatives:** Rotate content when Frequency rises and CTR starts to drop to prevent Ad Fatigue and maintain audience engagement.
 5. **Diversify Content Formats:** Mix Reels, Carousels, and Static Images, and produce 10–15 second Short Videos for the remaining products.  
-   * **Rationale:** Testing multiple formats identifies which drives the highest engagement and builds on the success of the Vanilla video.
+ 
 
 
 <hr>
