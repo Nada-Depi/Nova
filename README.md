@@ -657,7 +657,7 @@ Static Posts, Carousels, Reels, TikTok Videos, Stories, YouTube Shorts, Long-for
 4. **Monitor Frequency and Refresh Creatives:** Rotate content when Frequency rises and CTR starts to drop to prevent Ad Fatigue and maintain audience engagement.
 5. **Diversify Content Formats:** Mix Reels, Carousels, and Static Images, and produce 10–15 second Short Videos for the remaining products.  
    * **Rationale:** Testing multiple formats identifies which drives the highest engagement and builds on the success of the Vanilla video.
-[cite: 1]
+
 
 <hr>
 
